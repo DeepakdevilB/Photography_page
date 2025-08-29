@@ -1,0 +1,121 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Baloo Bhai 2", sans-serif;
+}
+.main_box{
+    background:url("3.jpg");
+    height: 100vh;
+    background-size: cover;
+}
+
+.button_one{
+    color: white;
+    font-size: 30px;
+    position: absolute;
+    left: 16px;
+    line-height: 60px;
+    transition: all 2s linear;
+}
+
+.sidebar_menu{
+    height: 100vh;
+    width: 300px;
+    position: fixed;
+    left: -350px;
+    background-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 5px 4px rgba(255, 255, 255, 0.5);
+    transition: all 0.3s linear;
+}
+
+.sidebar_menu .logo{
+    position: absolute;
+    width: 100%;
+    line-height: 60px;
+    box-shadow: 0 0 5px 5px rgba(255, 255, 255,0.2);
+}
+
+.sidebar_menu .logo a{
+    position: absolute;
+    left: 65px;
+    text-decoration: none;
+    font-size: 30px;
+    color: white;
+}
+
+.button2 i{
+    color: grey;
+    font-size: 28px;
+    position: absolute;
+    right: 20px;
+    line-height: 60px;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.menu{
+    position: absolute;
+    width: 100%;
+    top:100px;
+}
+
+.sidebar_menu .menu li{
+    margin-top: 6px;
+    padding:14px 20px;
+}
+
+.sidebar_menu .menu a,i{
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+}
+
+.sidebar_menu .menu i{
+    padding-right: 15px;
+}
+
+.sidebar_menu .socials{
+    position: absolute;
+    left:25%;
+    bottom: 50px;
+}
+
+.sidebar_menu .socials i{
+    opacity: 0.5;
+    color: white;
+    padding: 5px;
+}
+
+#check_{
+    display: none;
+}
+
+.sidebar_menu .menu li:hover{
+    box-shadow: 0 0 2px 3px rgba(255, 255, 255,0.2);
+}
+
+.button_one:hover{
+    transform: scale(1.2);
+    transition: all 0.3s linear;
+}
+
+.sidebar_menu .socials i:hover{
+    opacity:100%;
+    transform: scale(1.2);
+}
+
+.sidebar_menu .button2 i:hover{
+    font-size: 35px;
+}
+
+#check_:checked ~ .sidebar_menu{
+    left: 0px;
+}
+
+#check_:checked ~ .button_one{
+    opacity: 0;
+}
+
+#check_:checked ~ .sidebar_menu .button2 i{
+    opacity: 1;
+}
